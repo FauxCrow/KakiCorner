@@ -56,7 +56,7 @@ function Home() {
         <MenuCard icon={CirclePlus} isPrimary title={t('home-create')} onClick={() => navigate("/createevent")} />
         <MenuCard id="all-event-button" icon={Search} isPrimary title={t('home-find')} onClick={() => navigate("/eventsA/all")} />
         <MenuCard icon={ClipboardList} title={t('home-hosting')} onClick={() => navigate("/eventsA/created")} />
-        <MenuCard icon={CalendarCheck} title={t('home-attending')} onClick={() => navigate("/eventsA/joined")} />
+        <MenuCard id="joined-event-button" icon={CalendarCheck} title={t('home-attending')} onClick={() => navigate("/eventsA/joined")} />
       </div>
 
       {/* Old tiles, replaced by MenuCard above */}
