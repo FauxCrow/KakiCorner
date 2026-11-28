@@ -52,7 +52,12 @@ function Profile() {
           <div className="grid grid-cols-3 gap-2">
             {profile.interests.length > 0 ? (
               profile.interests.map((interests) => (
-                <div key={interests} className="bg-white rounded-xl flex items-center justify-center font-bold text-md shadow-md min-h-[75px]">{interests}</div>
+                <div
+                  key={interests}
+                  className="min-w-0 w-full bg-white rounded-xl px-3 py-2 shadow-md min-h-[75px] grid place-items-center text-center font-bold text-md [overflow-wrap:anywhere]"
+                >
+                  <span className="min-w-0 max-w-full">{interests}</span>
+                </div>
               ))
             ) : (
               <p translate="no" className="notranslate text-gray-500 text-left col-span-full">{t('no-interests')} </p>
@@ -65,7 +70,12 @@ function Profile() {
           <div className="grid grid-cols-3 gap-2">
             {profile.dietery_restrictions.length > 0 ? (
               profile.dietery_restrictions.map((dietery) => (
-                <div key={dietery} className="bg-white rounded-xl flex items-center justify-center font-bold text-md shadow-md min-h-[75px]">{dietery}</div>
+                <div
+                  key={dietery}
+                  className="min-w-0 w-full bg-white rounded-xl px-3 py-2 shadow-md min-h-[75px] grid place-items-center text-center font-bold text-md [overflow-wrap:anywhere]"
+                >
+                  <span className="min-w-0 max-w-full">{dietery}</span>
+                </div>
               ))
             ) : (
               <p translate="no" className="notranslate text-gray-500 text-left col-span-full">{t('no-dietary')} </p>

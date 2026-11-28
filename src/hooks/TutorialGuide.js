@@ -9,6 +9,15 @@ export const GuideProvider = ({ children }) => {
 
     const currentStep = activeTutorial ? activeTutorial.steps[currentStepIndex] : null;
 
+    const getTargetIds = (step) => {
+        if (!step?.targetId) return [];
+        return Array.isArray(step.targetId) ? step.targetId : [step.targetId];
+    };
+
+    const isTargetHighlighted = (elementId) => {
+        return getTargetIds(currentStep).includes(elementId);
+    };
+
     const getStartingStepIndex = (steps) => {
         const hashPath = window.location.hash.replace(/^#/, '').split('?')[0];
 
@@ -41,7 +50,9 @@ export const GuideProvider = ({ children }) => {
     const handleElementClick = (targetId) => {
         if (!currentStep) return;
 
-        if (currentStep.targetId === targetId) {
+        const targetIds = getTargetIds(currentStep);
+
+        if (targetIds.includes(targetId)) {
             if (currentStepIndex + 1 < activeTutorial.steps.length) {
                 setCurrentStepIndex((prev) => prev + 1);
             } else {
@@ -64,6 +75,7 @@ export const GuideProvider = ({ children }) => {
                 startGuide,
                 handleElementClick,
                 cancelGuide,
+                isTargetHighlighted,
             }}
         >
             {children}

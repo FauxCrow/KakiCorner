@@ -187,6 +187,7 @@ function EventDetails() {
             {canGiveFeedback && (
                 <>
                     <ActionButton
+                        id="leave-feedback-button"
                         title="Leave Feedback"
                         className="self-center"
                         disabled={feedbackGiven}

@@ -72,6 +72,52 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": 3,
+            "question": "How do I leave feedback after an event?",
+            "instruction": "Leave event feedback",
+            "steps": [
+                {
+                    "targetId": "back-button",
+                    "path": [
+                        "/selectmessages"
+                    ]
+                },
+                {
+                    "targetId": "home-button",
+                    "path": [
+                        "/messages",
+                        "/profile"
+                    ]
+                },
+                {
+                    "targetId": "joined-event-button",
+                    "path": [
+                        "/home"
+                    ]
+                },
+                {
+                    "targetId": "past-button",
+                    "path": [
+                        "/eventsA",
+                        "/eventsB"
+                    ]
+                },
+                {
+                    "targetId": "see-details-button",
+                    "path": [
+                        "/eventsA",
+                        "/eventsB"
+                    ]
+                },
+                {
+                    "targetId": "leave-feedback-button",
+                    "path": [
+                        "/eventdetails"
+                    ]
+                }
+            ]
         }
     ]
 }

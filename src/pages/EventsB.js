@@ -258,7 +258,7 @@ function EventsB() {
                 {(eventType === "created" || eventType === "joined") && (
                     <div className="text-left flex flex-row gap-x-4 w-full">
                         <ActionButton translate="no" title={t('current')} className="self-center" onClick={() => handleOptionClick(true)} />
-                        <ActionButton translate="no" title={t('past')} className="self-center" onClick={() => handleOptionClick(false)} />
+                        <ActionButton id="past-button" translate="no" title={t('past')} className="self-center" onClick={() => handleOptionClick(false)} />
                     </div>
                 )}
             </div>
