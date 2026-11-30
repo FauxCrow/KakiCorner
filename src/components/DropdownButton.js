@@ -21,15 +21,15 @@ export default function DropdownButton({ value, onChange, options, placeholder }
             {/* Trigger Button */}
             <div
                 onClick={() => setIsOpen(!isOpen)}
-                className="py-1.5 px-2 text-sm bg-white border border-gray-300 rounded-lg cursor-pointer truncate flex items-center justify-between select-none"
+                className="py-1.5 px-2 text-sm bg-white border border-zinc-300 rounded-lg cursor-pointer truncate flex items-center justify-between select-none"
             >
                 <span className="truncate">{selectedLabel}</span>
-                <span className="text-gray-400 text-[10px] ml-1">▼</span>
+                <span className="text-zinc-400 text-[10px] ml-1">▼</span>
             </div>
 
             {/* Popup Menu */}
             {isOpen && (
-                <div className="absolute z-50 mt-1 w-full bg-white border border-gray-300 rounded-lg shadow-lg max-h-40 overflow-y-auto">
+                <div className="absolute z-50 mt-1 w-full bg-white border border-zinc-300 rounded-lg shadow-lg max-h-40 overflow-y-auto">
                     {options.map((opt) => (
                         <div
                             key={opt.value}

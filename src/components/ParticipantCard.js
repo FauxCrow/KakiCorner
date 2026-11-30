@@ -69,10 +69,10 @@ export default function ParticipantCard({
     };
 
     return (
-        <div className="w-full mx-auto max-w-md p-6 bg-gray-100 rounded-2xl shadow-sm flex-shrink-0">
+        <div className="w-full mx-auto max-w-md p-6 bg-zinc-100 rounded-2xl shadow-sm flex-shrink-0">
             <div className="flex flex-col w-full gap-y-4">
                 <div className="flex items-center w-full gap-6">
-                    <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
+                    <div className="w-16 h-16 bg-zinc-200 rounded-full flex items-center justify-center">
                         <Avatar iconSize={32} className = "w-16 h-16"></Avatar>
                     </div>
                     <div className="flex flex-col">
@@ -84,8 +84,8 @@ export default function ParticipantCard({
 
                 {(isOwner) && (
                     <div className="flex items-center justify-between w-full gap-2">
-                        <ActionButton title="Accept" className="self-center text-right bg-gray-300" onClick={() => handleAcceptClick()} />
-                        <ActionButton title="Remove" className="self-center text-right bg-gray-300" onClick={() => handleRemoveClick()} />
+                        <ActionButton title="Accept" className="self-center text-right bg-zinc-300" onClick={() => handleAcceptClick()} />
+                        <ActionButton title="Remove" className="self-center text-right bg-zinc-300" onClick={() => handleRemoveClick()} />
                     </div>
                 )}
             </div>

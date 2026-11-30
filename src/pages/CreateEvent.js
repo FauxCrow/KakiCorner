@@ -435,11 +435,11 @@ function CreateEvent({ isEdit = false }) {
                         value={description}
                         onChange={(e) => setDescription(e.target.value)}
                         placeholder="We will..."
-                        className="w-full p-4 rounded-2xl border-2 border-gray-200 text-sm placeholder:text-gray-400 resize-none focus:outline-none"
+                        className="w-full p-4 rounded-2xl border-2 border-stone-200 text-sm placeholder:text-stone-400 resize-none focus:outline-none"
                     ></textarea>
 
                     {!description.trim() && (
-                        <p className="text-center text-sm text-gray-500">Please describe the activity to continue.</p>
+                        <p className="text-center text-sm text-stone-500">Please describe the activity to continue.</p>
                     )}
 
                     {/* <ActionButton title="Next" className="self-center" onClick={handleNextClick} /> */}
@@ -534,14 +534,14 @@ function CreateEvent({ isEdit = false }) {
                         value={location}
                         onChange={(e) => setLocation(e.target.value)}
                         placeholder="Location..."
-                        className="w-full p-4 rounded-2xl border-2 border-gray-200 text-sm placeholder:text-gray-400 focus:outline-none"
+                        className="w-full p-4 rounded-2xl border-2 border-stone-200 text-sm placeholder:text-stone-400 focus:outline-none"
                     /> */}
                     <input
                         type="text"
                         value={location}
                         onChange={(e) => handleLocationChange(e.target.value)}
                         placeholder="Type an address or postal code"
-                        className="w-full p-4 rounded-2xl border-2 border-gray-200 text-sm placeholder:text-gray-400 focus:outline-none"
+                        className="w-full p-4 rounded-2xl border-2 border-stone-200 text-sm placeholder:text-stone-400 focus:outline-none"
                     />
 
                     <SuggestionList suggestions={suggestions} onSelect={handleSuggestionClick} />
@@ -551,7 +551,7 @@ function CreateEvent({ isEdit = false }) {
                     {/* Pickup cards only appear once an address has been entered */}
                     {location.trim() ? (
                         <>
-                            <p className="text-left text-sm text-gray-500 -mt-4">Further details will be announced in the group chat.</p>
+                            <p className="text-left text-sm text-stone-500 -mt-4">Further details will be announced in the group chat.</p>
 
                             <div className="grid grid-cols-2 gap-4">
                                 {/* {PICKUP_LOCATIONS.map((item) => ( */}
@@ -566,14 +566,14 @@ function CreateEvent({ isEdit = false }) {
                             </div>
                         </>
                     ) : (
-                        <p className="text-left text-sm text-gray-500 -mt-4">Please add an address to select a pickup point.</p>
+                        <p className="text-left text-sm text-stone-500 -mt-4">Please add an address to select a pickup point.</p>
                     )}
 
                     {/* <EventOverviewCard details={["Board Games on 01 October 2026 at 11:45PM."]} /> */}
                     <EventOverviewCard details={[whenText]} />
 
                     {!location.trim() && (
-                        <p className="text-center text-sm text-gray-500">Please enter a location to continue.</p>
+                        <p className="text-center text-sm text-stone-500">Please enter a location to continue.</p>
                     )}
 
                     {/* <ActionButton title="Next" className="self-center" onClick={handleNextClick} /> */}

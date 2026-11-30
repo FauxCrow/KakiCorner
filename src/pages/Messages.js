@@ -93,7 +93,7 @@ function Messages() {
           />
         ))
       ) : (
-        <p translate="no" className="notranslate text-gray-500">{t('no-active')}</p>
+        <p translate="no" className="notranslate text-zinc-500">{t('no-active')}</p>
       )}
 
       <h1 translate="no" className="notranslate text-left font-bold text-xl w-full mx-auto max-w-md">{t('archived')}</h1>
@@ -110,7 +110,7 @@ function Messages() {
           />
         ))
       ) : (
-        <p translate="no" className="notranslate text-gray-500">{t('no-archived')}</p>
+        <p translate="no" className="notranslate text-zinc-500">{t('no-archived')}</p>
       )}
     </main>
 

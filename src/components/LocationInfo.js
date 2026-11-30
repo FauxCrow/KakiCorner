@@ -10,7 +10,7 @@ export default function LocationInfo({
 
     return (
         <div className="flex items-start gap-x-2 text-left">
-            <MapPin size={20} className="flex-shrink-0 mt-0.5 text-gray-700" />
+            <MapPin size={20} className="flex-shrink-0 mt-0.5 text-zinc-700" />
             <p className="min-w-0 break-words text-base">
                 {hasRegion && <span className="font-bold">{region}: </span>}
                 {/* Addresses shouldn't be translated */}

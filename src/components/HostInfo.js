@@ -13,7 +13,7 @@ export default function HostInfo({
     return (
         // text-left: the app is centred by default (App.css)
         <div className="flex flex-col gap-y-1 text-left">
-            <span className="text-sm text-gray-700">Event Host</span>
+            <span className="text-sm text-zinc-700">Event Host</span>
 
             <div className="flex items-center gap-x-3">
                 <Avatar className="w-10 h-10" iconSize={24} />

@@ -9,7 +9,7 @@ export default function FilterButton({
 }) {
     return (
         <button
-            className="w-full p-4 mx-auto rounded-2xl bg-gray-200 shadow-md flex flex-row items-center justify-center gap-x-2 text-sm hover:scale-105 transition"
+            className="w-full p-4 mx-auto rounded-2xl bg-zinc-200 shadow-md flex flex-row items-center justify-center gap-x-2 text-sm hover:scale-105 transition"
             {...props}
         >
             {Icon && <Icon size={iconSize} className="shrink-0" />}

@@ -183,7 +183,7 @@ function EventsB() {
 
                 {/* Collapsible Dropdown Filters Bar */}
                 {isFilterOpen && (
-                    <div className="grid grid-cols-2 gap-2 bg-gray-100 p-2.5 rounded-xl">
+                    <div className="grid grid-cols-2 gap-2 bg-stone-100 p-2.5 rounded-xl">
                         {/* Activity Dropdown */}
                         <DropdownButton
                             value={selectedActivity}
@@ -270,7 +270,7 @@ function EventsB() {
                         <EventCard key={event.id} event={event} />
                     ))
                 ) : (
-                    <p className="text-gray-500">No events found for this category.</p>
+                    <p className="text-stone-500">No events found for this category.</p>
                 )}
             </div>
         </main>

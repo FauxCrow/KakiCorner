@@ -80,7 +80,7 @@ function MessageChat() {
     <div className="py-4 px-4 flex flex-col gap-y-4 w-full mx-auto max-w-md">
       <ActionButton id="back-button" translate="no" title={t('back')} className="notranslate w-fit text-left" onClick={() => navigate(`/messages`)} />
       <div className="flex items-center w-full gap-6">
-        {/* <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center flex-shrink-0">
+        {/* <div className="w-12 h-12 bg-stone-200 rounded-full flex items-center justify-center flex-shrink-0">
           <img></img>
         </div> */}
         <ActivityIcon tag={event.tag} size={24} className="w-12 h-12 rounded-full" />
@@ -99,7 +99,7 @@ function MessageChat() {
               <React.Fragment key={index}>
                 {showDateDivider && (
                   <div className="flex justify-center">
-                    <span className="bg-gray-200 text-gray-600 text-xs font-medium px-3 py-1 rounded-full shadow-sm">
+                    <span className="bg-stone-200 text-stone-600 text-xs font-medium px-3 py-1 rounded-full shadow-sm">
                       {msg.date}
                     </span>
                   </div>
@@ -110,7 +110,7 @@ function MessageChat() {
             );
           })
         ) : (
-          <p className="text-gray-500">No messages yet.</p>
+          <p className="text-stone-500">No messages yet.</p>
         )}
 
         <div ref={messagesEndRef} />
@@ -118,12 +118,12 @@ function MessageChat() {
 
     <footer className="w-full p-4 z-50 bg-white shadow-sm flex-shrink-0 flex items-center gap-2 mx-auto max-w-md">
         <textarea id="message" rows="1" value={inputText} onChange={(e) => setInputText(e.target.value)} onKeyDown={(e) => {if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleSendMessage(); }}}
-          className="notranslate rounded-xl border border-2 border-gray-200 text-heading text-sm block w-full p-3 placeholder:text-gray-400 resize-none focus:outline-none whitespace-nowrap overflow-x-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]" 
+          className="notranslate rounded-xl border border-2 border-stone-200 text-heading text-sm block w-full p-3 placeholder:text-stone-400 resize-none focus:outline-none whitespace-nowrap overflow-x-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]" 
           translate="no"
           placeholder={t('type')}
         ></textarea>
         
-        <button className="bg-gray-400 text-white p-3 rounded-full flex items-center justify-center flex-shrink-0 transition-colors shadow-md" onClick={handleSendMessage} >
+        <button className="bg-stone-400 text-white p-3 rounded-full flex items-center justify-center flex-shrink-0 transition-colors shadow-md" onClick={handleSendMessage} >
           <Send size={18} />
         </button>
       </footer>

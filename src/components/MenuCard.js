@@ -27,9 +27,9 @@ export default function MenuCard({
         <button
             id={id}
             onClick={handleClick}
-            // className={`w-full p-4 min-h-[150px] bg-gray-100 rounded-2xl shadow-md flex items-end justify-center text-base hover:scale-105 transition ${isTarget
+            // className={`w-full p-4 min-h-[150px] bg-zinc-100 rounded-2xl shadow-md flex items-end justify-center text-base hover:scale-105 transition ${isTarget
             // Primary (action) tiles are darker and bold, so they look different from the "my events" lists
-            className={`w-full p-4 min-h-[150px] ${isTarget ? '' : isPrimary ? 'bg-gray-300 font-semibold' : 'bg-gray-100'} rounded-2xl shadow-md flex flex-col items-center justify-center gap-y-3 text-lg text-center hover:scale-105 transition ${isTarget
+            className={`w-full p-4 min-h-[150px] ${isTarget ? '' : isPrimary ? 'bg-zinc-300 font-semibold' : 'bg-zinc-100'} rounded-2xl shadow-md flex flex-col items-center justify-center gap-y-3 text-lg text-center hover:scale-105 transition ${isTarget
                     ? 'bg-yellow-400 text-black ring-4 ring-yellow-500 animate-pulse font-bold scale-105 z-50'
                     : ''
                 } disabled:opacity-50 disabled:hover:scale-100 ${className}`}

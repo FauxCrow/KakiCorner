@@ -28,7 +28,7 @@ export default function ActionButton({
             className={`px-8 py-3 rounded-xl shadow-md text-base transition duration-300 ${
                 isTarget
                     ? 'bg-yellow-400 text-black ring-4 ring-yellow-500 animate-pulse font-bold scale-105 z-50'
-                    : 'bg-gray-100 hover:scale-105'
+                    : 'bg-zinc-100 hover:scale-105'
             } disabled:opacity-50 disabled:hover:scale-100 ${className}`}
             {...props}
         >

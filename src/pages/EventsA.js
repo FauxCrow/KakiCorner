@@ -296,8 +296,8 @@ function EventsA() {
                                                     onClick={() => setSelectedDateOption(selectedDateOption === d.val ? null : d.val)}
                                                     className={`p-3 rounded-2xl text-base shadow transition ${
                                                         selectedDateOption === d.val 
-                                                            ? 'bg-gray-600 text-white font-bold' 
-                                                            : 'bg-gray-100 text-gray-800'
+                                                            ? 'bg-stone-600 text-white font-bold' 
+                                                            : 'bg-stone-100 text-stone-800'
                                                     }`}
                                                 >
                                                     {d.label} {selectedDateOption === d.val && '✓'}
@@ -317,8 +317,8 @@ function EventsA() {
                                                     onClick={() => setSelectedTimeOption(selectedTimeOption === t.val ? null : t.val)}
                                                     className={`p-3 rounded-2xl text-base shadow transition ${
                                                         selectedTimeOption === t.val 
-                                                            ? 'bg-gray-600 text-white font-bold' 
-                                                            : 'bg-gray-100 text-gray-800'
+                                                            ? 'bg-stone-600 text-white font-bold' 
+                                                            : 'bg-stone-100 text-stone-800'
                                                     }`}
                                                 >
                                                     {t.label} {selectedTimeOption === t.val && '✓'}
@@ -331,8 +331,8 @@ function EventsA() {
                                             onClick={() => setIsFilterOpen(false)}
                                             className={`mt-4 p-4 rounded-2xl font-bold text-lg shadow transition ${
                                                 selectedDateOption || selectedTimeOption 
-                                                    ? 'bg-gray-600 text-white cursor-pointer hover:bg-gray-700' 
-                                                    : 'bg-gray-300 text-gray-500 cursor-not-allowed'
+                                                    ? 'bg-stone-600 text-white cursor-pointer hover:bg-stone-700' 
+                                                    : 'bg-stone-300 text-stone-500 cursor-not-allowed'
                                             }`}
                                         >
                                             {selectedDateOption || selectedTimeOption ? 'Apply Filter' : 'Select a Date or Time'}
@@ -356,7 +356,7 @@ function EventsA() {
                                                         setSelectedFilterValue(region);
                                                         setIsFilterOpen(false);
                                                     }}
-                                                    className="p-4 bg-gray-100 rounded-2xl font-bold text-base shadow text-center transition flex items-center justify-center min-h-[60px] hover:scale-105 transition"
+                                                    className="p-4 bg-stone-100 rounded-2xl font-bold text-base shadow text-center transition flex items-center justify-center min-h-[60px] hover:scale-105 transition"
                                                 >
                                                     {region}
                                                 </button>
@@ -372,7 +372,7 @@ function EventsA() {
                                 <EventCard key={event.id} event={event} />
                             ))
                         ) : (
-                            <p className="text-gray-500">No events found for this category.</p>
+                            <p className="text-stone-500">No events found for this category.</p>
                         )
                     )}
                 </div>

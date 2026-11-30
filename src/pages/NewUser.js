@@ -324,24 +324,24 @@ function NewUser({ isEdit = false }) {
                         value={caretakerPhone}
                         onChange={(e) => setCaretakerPhone(e.target.value.replace(/\D/g, "").slice(0, 8))}
                         placeholder="Phone Number..."
-                        className="w-full p-4 rounded-2xl border-2 border-gray-200 text-base placeholder:text-gray-400 focus:outline-none"
+                        className="w-full p-4 rounded-2xl border-2 border-stone-200 text-base placeholder:text-stone-400 focus:outline-none"
                     /> */}
 
                     {/* "+65" is fixed text beside the box, so only the 8 digits are typed and saved */}
-                    <div className="w-full flex items-center rounded-2xl border-2 border-gray-200 overflow-hidden">
-                        <span className="notranslate px-4 py-4 bg-gray-100 text-base text-gray-600 border-r-2 border-gray-200">+65</span>
+                    <div className="w-full flex items-center rounded-2xl border-2 border-stone-200 overflow-hidden">
+                        <span className="notranslate px-4 py-4 bg-stone-100 text-base text-stone-600 border-r-2 border-stone-200">+65</span>
                         <input
                             type="tel"
                             inputMode="numeric"
                             value={caretakerPhone}
                             onChange={(e) => setCaretakerPhone(e.target.value.replace(/\D/g, "").slice(0, 8))}
                             placeholder="Phone Number..."
-                            className="flex-1 min-w-0 p-4 text-base placeholder:text-gray-400 focus:outline-none"
+                            className="flex-1 min-w-0 p-4 text-base placeholder:text-stone-400 focus:outline-none"
                         />
                     </div>
 
                     {/* {!isValidPhone && (
-                        <p className="text-center text-sm text-gray-500">Please enter an 8-digit number starting with 6, 8 or 9.</p>
+                        <p className="text-center text-sm text-stone-500">Please enter an 8-digit number starting with 6, 8 or 9.</p>
                     )} */}
 
                     <ActionButton title="Next" className="self-center" disabled={!isValidPhone} onClick={handleNextClick} />
@@ -353,7 +353,7 @@ function NewUser({ isEdit = false }) {
             {step === 5 && (
                 <>
                     <h1 className="text-center text-xl">What are your interests?</h1>
-                    <p className="text-center text-sm text-gray-500">Leave unselected if none apply to you.</p>
+                    <p className="text-center text-sm text-stone-500">Leave unselected if none apply to you.</p>
 
                     <div className="flex flex-col gap-y-2">
                         {activities.map((item) => (
@@ -398,7 +398,7 @@ function NewUser({ isEdit = false }) {
             {step === 7 && (
                 <>
                     <h1 className="text-center text-xl">Do you have dietary restrictions?</h1>
-                    <p className="text-center text-sm text-gray-500">Leave unselected if none apply to you.</p>
+                    <p className="text-center text-sm text-stone-500">Leave unselected if none apply to you.</p>
 
                     <div className="flex flex-col gap-y-2">
                         {dietaryOptions.map((item) => (
@@ -427,7 +427,7 @@ function NewUser({ isEdit = false }) {
                                     value={item.text}
                                     onChange={(e) => updateCustomDietary(item.id, { text: e.target.value })}
                                     placeholder="e.g. Peanut allergy"
-                                    className="w-full p-2 rounded-xl border-2 border-gray-200 bg-white text-center text-sm focus:outline-none"
+                                    className="w-full p-2 rounded-xl border-2 border-stone-200 bg-white text-center text-sm focus:outline-none"
                                 />
                             </CheckboxCard>
                         ))}

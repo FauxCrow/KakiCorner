@@ -6,7 +6,7 @@ export default function EventIconLine({
 }) {
     return (
         <div className="flex flex-row gap-x-2 items-center">
-            <div className="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+            <div className="w-10 h-10 bg-zinc-200 rounded-full flex items-center justify-center">
                 <Icon></Icon>
             </div>
             
