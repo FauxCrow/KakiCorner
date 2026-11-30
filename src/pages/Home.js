@@ -3,7 +3,7 @@ import NavBar from '../components/NavigationBar';
 import { useNavigate } from 'react-router-dom';
 import { useEffect } from "react";
 // import eventData from "../content/events.json";
-import { getCurrentUserId, getCurrentUser } from "../utils/db";
+import { getCurrentUserId, getCurrentUser, getCondition } from "../utils/db";
 import MenuCard from '../components/MenuCard';
 import { CirclePlus, Search, ClipboardList, CalendarCheck } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -12,6 +12,15 @@ function Home() {
   const { t } = useTranslation();
   const navigate = useNavigate();
   const user = getCurrentUser();
+  const condition = getCondition();
+
+  const handleNavigation = (page) => {
+    if (condition === "B") {
+      navigate(`/eventsB/${page}`);
+    } else {
+      navigate(`/eventsA/${page}`);
+    }
+  };
 
   useEffect(() => {
     const loadInitialData = async () => {
@@ -54,9 +63,9 @@ function Home() {
         <MenuCard icon={CalendarCheck} title="Events I'm Attending" onClick={() => navigate("/eventsA/joined")} /> */}
         {/* Labels come from src/locales so they change with the language (Home is "notranslate" for Google Translate) */}
         <MenuCard icon={CirclePlus} isPrimary title={t('home-create')} onClick={() => navigate("/createevent")} />
-        <MenuCard id="all-event-button" icon={Search} isPrimary title={t('home-find')} onClick={() => navigate("/eventsA/all")} />
-        <MenuCard icon={ClipboardList} title={t('home-hosting')} onClick={() => navigate("/eventsA/created")} />
-        <MenuCard id="joined-event-button" icon={CalendarCheck} title={t('home-attending')} onClick={() => navigate("/eventsA/joined")} />
+        <MenuCard id="all-event-button" icon={Search} isPrimary title={t('home-find')} onClick={() => handleNavigation("all")} />
+        <MenuCard icon={ClipboardList} title={t('home-hosting')} onClick={() => handleNavigation("created")} />
+        <MenuCard id="joined-event-button" icon={CalendarCheck} title={t('home-attending')} onClick={() => handleNavigation("joined")} />
       </div>
 
       {/* Old tiles, replaced by MenuCard above */}
