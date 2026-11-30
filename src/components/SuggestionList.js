@@ -9,14 +9,14 @@ export default function SuggestionList({
 
     return (
         // flex-shrink-0: without it the scrolling page squashes this list down to just its border
-        <div className="w-full flex flex-col flex-shrink-0 rounded-2xl border-2 border-gray-200 bg-white overflow-hidden -mt-4">
+        <div className="w-full flex flex-col flex-shrink-0 rounded-2xl border-2 border-zinc-200 bg-white overflow-hidden -mt-4">
             {suggestions.map((place, index) => (
                 <button
                     key={`${index}-${place.address}`}
-                    className="notranslate p-3 flex items-center gap-x-3 text-left text-sm border-b border-gray-200 last:border-b-0 hover:bg-gray-100"
+                    className="notranslate p-3 flex items-center gap-x-3 text-left text-sm border-b border-zinc-200 last:border-b-0 hover:bg-zinc-100"
                     onClick={() => onSelect(place)}
                 >
-                    <MapPin size={18} className="flex-shrink-0 text-gray-500" />
+                    <MapPin size={18} className="flex-shrink-0 text-zinc-500" />
                     {place.address}
                 </button>
             ))}

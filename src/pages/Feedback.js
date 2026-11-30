@@ -119,8 +119,8 @@ function Feedback() {
 
             <main className="flex-1 py-4 px-4 overflow-y-auto min-h-0 flex flex-col gap-y-4 w-full mx-auto max-w-md">
                 <ActionButton translate="no" title={t('back')} className="w-fit text-left" onClick={() => navigate(-1)} />
-                {/* <p className="text-gray-500">{event ? "You have already given feedback for this event." : "This event no longer exists."}</p> */}
-                <p className="text-gray-500">{blockedMessage}</p>
+                {/* <p className="text-stone-500">{event ? "You have already given feedback for this event." : "This event no longer exists."}</p> */}
+                <p className="text-stone-500">{blockedMessage}</p>
             </main>
         </div>;
     }
@@ -136,7 +136,7 @@ function Feedback() {
 
             <div className="flex flex-col gap-y-1 text-center">
                 <h1 className="text-xl">{STEP_TITLES[step - 1]}</h1>
-                <p className="text-sm text-gray-500">{event.tag} · {formatDate(event.date)}</p>
+                <p className="text-sm text-stone-500">{event.tag} · {formatDate(event.date)}</p>
             </div>
 
             {/* Step 1: Rating */}
@@ -197,7 +197,7 @@ function Feedback() {
                         value={comment}
                         onChange={(e) => setComment(e.target.value)}
                         placeholder="Type here (optional)"
-                        className="w-full p-4 rounded-2xl border-2 border-gray-200 text-sm placeholder:text-gray-400 resize-none focus:outline-none"
+                        className="w-full p-4 rounded-2xl border-2 border-stone-200 text-sm placeholder:text-stone-400 resize-none focus:outline-none"
                     ></textarea>
 
                     <ActionButton translate="no" title={t('submit')} className="self-center" onClick={handleSubmitClick} />

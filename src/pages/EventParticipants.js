@@ -29,7 +29,7 @@ function EventParticipants() {
 
             <main className="flex-1 py-4 px-4 overflow-y-auto min-h-0 flex flex-col gap-y-4 w-full mx-auto max-w-md">
                 <ActionButton translate="no" id="back-button" title={t('back')} className="w-fit text-left" onClick={() => navigate(-1)} />
-                <p className="text-gray-500">This event no longer exists.</p>
+                <p className="text-stone-500">This event no longer exists.</p>
             </main>
         </div>;
     }
@@ -46,7 +46,7 @@ function EventParticipants() {
                     <ParticipantCard key={participant} id={participant} event_id={selectedEvent.id} isOwner={false}></ParticipantCard>
                 ))
             ) : (
-                <p className="text-gray-500">No participants have signed up yet.</p>
+                <p className="text-stone-500">No participants have signed up yet.</p>
             )}
 
             {/* {(selectedEvent.host === Number(pID) && selectedEvent.pending_id.length > 0) && ( */}

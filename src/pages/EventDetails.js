@@ -111,7 +111,7 @@ function EventDetails() {
 
                 </div>
 
-                <p className="text-gray-500">This event no longer exists.</p>
+                <p className="text-zinc-500">This event no longer exists.</p>
             </main>
         </div>;
     }
@@ -127,7 +127,7 @@ function EventDetails() {
             <h1 className="text-left font-bold text-xl">{selectedEvent.tag}</h1>
 
             {isPast && (
-                <p className="text-sm text-gray-500 -mt-2">This event has ended.</p>
+                <p className="text-sm text-zinc-500 -mt-2">This event has ended.</p>
             )}
             {/* <img src={selectedEvent.img} className="rounded-xl"></img> */}
             <ActivityIcon tag={selectedEvent.tag} size={72} className="w-full h-40 rounded-xl" />
@@ -140,7 +140,7 @@ function EventDetails() {
 
             <h2 translate="no" className="text-left font-bold">{t('participants')}</h2>
 
-            <div className="w-full mx-auto max-w-md p-6 bg-gray-100 rounded-2xl shadow-sm flex-shrink-0 flex flex-col gap-y-4">
+            <div className="w-full mx-auto max-w-md p-6 bg-zinc-100 rounded-2xl shadow-sm flex-shrink-0 flex flex-col gap-y-4">
                 <div className="flex items-center justify-between w-full gap-2">
                     {/* "text-red" isn't a Tailwind colour, so it never showed red */}
                     {/* <h3 className="text-left text-red">{selectedEvent.max_slots - selectedEvent.participants_id.length} slots left, {selectedEvent.pending_id.length} pending!</h3> */}
@@ -155,7 +155,7 @@ function EventDetails() {
 
                 <ProgressBar value={selectedEvent.participants_id.length} max={selectedEvent.max_slots}></ProgressBar>
 
-                <ActionButton id="see-participants-button" translate="no" title={t('see-participants')} className="self-center bg-gray-300" onClick={() => navigate(`/eventparticipants/${selectedEvent.id}`)} />
+                <ActionButton id="see-participants-button" translate="no" title={t('see-participants')} className="self-center bg-zinc-300" onClick={() => navigate(`/eventparticipants/${selectedEvent.id}`)} />
             </div>
 
             {/* Edit / Delete / Leave / Join are hidden once the event has passed */}
@@ -194,7 +194,7 @@ function EventDetails() {
                         onClick={() => navigate(`/feedback/${selectedEvent.id}`)}
                     />
                     {feedbackGiven && (
-                        <p className="text-center text-sm text-gray-500 -mt-2">Thank you, your feedback has been received.</p>
+                        <p className="text-center text-sm text-zinc-500 -mt-2">Thank you, your feedback has been received.</p>
                     )}
                 </>
             )}

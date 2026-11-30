@@ -12,7 +12,7 @@ export default function StepIndicator({
             {steps.map((step) => (
                 // <div
                 //     key={step}
-                //     className={`w-10 h-10 rounded-full flex items-center justify-center text-xl ${step === current ? 'bg-gray-400 shadow-md' : 'bg-gray-200'}`}
+                //     className={`w-10 h-10 rounded-full flex items-center justify-center text-xl ${step === current ? 'bg-zinc-400 shadow-md' : 'bg-zinc-200'}`}
                 // >
                 //     {step}
                 // </div>
@@ -23,7 +23,7 @@ export default function StepIndicator({
                     aria-label={`Go to step ${step}`}
                     disabled={!onStepClick}
                     onClick={() => step !== current && onStepClick(step)}
-                    className={`w-10 h-10 rounded-full flex items-center justify-center text-xl transition ${step === current ? 'bg-gray-400 shadow-md' : 'bg-gray-200'} ${onStepClick && step !== current ? 'hover:scale-110 cursor-pointer' : 'cursor-default'}`}
+                    className={`w-10 h-10 rounded-full flex items-center justify-center text-xl transition ${step === current ? 'bg-zinc-400 shadow-md' : 'bg-zinc-200'} ${onStepClick && step !== current ? 'hover:scale-110 cursor-pointer' : 'cursor-default'}`}
                 >
                     {step}
                 </button>

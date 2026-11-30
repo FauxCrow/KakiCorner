@@ -5,7 +5,7 @@ import { Plus, Minus } from 'lucide-react';
 function StepButton({ icon: Icon, isVisible, isDisabled = false, onClick }) {
     return (
         <button
-            className={`w-10 h-10 bg-gray-100 rounded-lg shadow-md flex items-center justify-center flex-shrink-0 hover:scale-105 transition disabled:opacity-30 disabled:hover:scale-100 ${isVisible ? '' : 'invisible'}`}
+            className={`w-10 h-10 bg-zinc-100 rounded-lg shadow-md flex items-center justify-center flex-shrink-0 hover:scale-105 transition disabled:opacity-30 disabled:hover:scale-100 ${isVisible ? '' : 'invisible'}`}
             disabled={isDisabled}
             onClick={onClick}
         >
@@ -45,7 +45,7 @@ export default function StepperInput({
                 value={value}
                 readOnly={readOnly}
                 onChange={(e) => onChange?.(e.target.value)}
-                className="w-full min-w-0 p-3 rounded-xl border-2 border-gray-200 text-center text-base focus:outline-none"
+                className="w-full min-w-0 p-3 rounded-xl border-2 border-zinc-200 text-center text-base focus:outline-none"
             />
 
             {isVertical ? decrementButton : incrementButton}

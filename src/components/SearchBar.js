@@ -26,7 +26,7 @@ const SearchBar = ({
       value={query}
       onChange={(e) => setQuery(e.target.value)}
       placeholder={placeholder}
-      className="p-2 w-full bg-gray-200 rounded-xl"
+      className="p-2 w-full bg-zinc-200 rounded-xl"
     />
   );
 };

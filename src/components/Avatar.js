@@ -8,7 +8,7 @@ export default function Avatar({
 }) {
 
     return (
-        <div className={`${className} bg-gray-200 rounded-full flex items-center justify-center flex-shrink-0 overflow-hidden`}>
+        <div className={`${className} bg-zinc-200 rounded-full flex items-center justify-center flex-shrink-0 overflow-hidden`}>
             <UserRound size={iconSize} color="#9CA3AF" fill="#9CA3AF" />
         </div>
     );
