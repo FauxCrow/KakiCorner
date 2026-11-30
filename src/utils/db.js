@@ -99,3 +99,6 @@ export const addFeedback = (entry) => {
 
 export const hasGivenFeedback = (eventId, userId) =>
     getFeedback().some((entry) => entry.event_id === Number(eventId) && entry.user_id === Number(userId));
+
+// ---------- A/B Testing ----------
+export const getCondition = () => read("condition");
