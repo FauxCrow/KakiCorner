@@ -245,7 +245,6 @@ function EventsA() {
                         <>
                             {!activeFilterCategory && (
                                 <>
-                                    <ActionButton translate="no" title={t('back')} className="w-fit text-left" onClick={() => setIsFilterOpen(!isFilterOpen)} />
                                     <div className="flex flex-col gap-y-4 max-w-xs mx-auto items-center w-full">
                                         <h2 translate="no" className="font-bold text-lg mb-1">{t('filter-choose')}</h2>
                                         <FilterButton icon={UserGroup} title='Sort By Activity' iconSize={40} onClick={() => setActiveFilterCategory('activity')} />
