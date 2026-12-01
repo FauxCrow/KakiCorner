@@ -62,7 +62,7 @@
             "region": "Central",
             "max_slots": 5,
             "participants_id": [1, 3],
-            "pending_id": [4]
+            "pending_id": []
         },
         {
             "id": 5,
@@ -110,7 +110,7 @@
             "region": "Central",
             "max_slots": 6,
             "participants_id": [1],
-            "pending_id": [2]
+            "pending_id": [2, 4]
         },
         {
             "id": 8,
