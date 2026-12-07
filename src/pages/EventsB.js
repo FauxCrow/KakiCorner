@@ -100,8 +100,12 @@ function EventsB() {
         // Search query filter
         if (searchQuery.trim() !== "") {
             baseEvents = baseEvents.filter(event =>
-                event.description &&
-                event.description.toLowerCase().includes(searchQuery.toLowerCase())
+                (event.description &&
+                event.description.toLowerCase().includes(searchQuery.toLowerCase())) ||  
+                (event.title && 
+                event.title.toLowerCase().includes(searchQuery.toLowerCase())) ||
+                (event.region && 
+                event.region.toLowerCase().includes(searchQuery.toLowerCase()))
             );
         }
 
