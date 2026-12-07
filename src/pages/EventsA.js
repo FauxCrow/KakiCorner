@@ -7,7 +7,7 @@ import EventCard from '../components/EventCard';
 // import eventData from "../content/events.json";
 import { getEvents, getCurrentUserId } from "../utils/db";
 import ActionButton from "../components/ActionButton";
-import { isPastEvent } from "../utils/date";
+import { isPastEvent, toDateTime } from "../utils/date";
 import SearchBar from "../components/SearchBar";
 import { Funnel, UserGroup, CalendarClock, MapPinned, Dices, Dumbbell, Palette, Music, Puzzle, CakeSlice, CookingPot, Sprout } from 'lucide-react';
 import FilterButton from "../components/FilterButton";
@@ -173,6 +173,22 @@ function EventsA() {
                 return matchesDate && matchesTime;
             });
         }
+
+        baseEvents = [...baseEvents].sort((a, b) => {
+            const timeA = toDateTime(a.date, a.time).getTime();
+            const timeB = toDateTime(b.date, b.time).getTime();
+
+            const validA = !Number.isNaN(timeA);
+            const validB = !Number.isNaN(timeB);
+
+            if (!validA && !validB) return 0;
+            if (!validA) return 1;
+            if (!validB) return -1;
+
+            return timeA - timeB;
+        });
+
+        setFilteredEvents(baseEvents);
 
         setFilteredEvents(baseEvents);
     }, [eventType, pID, isCurrentTab, searchQuery, selectedFilterValue, activeFilterCategory, selectedDateOption, selectedTimeOption]);
